@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Virtual environment (uv)
+.venv/
+venv/
+
+# uv lockfile is intentionally kept, but cache is not
+.uv/
+
+# TFLite / model artifacts
+models/*.tflite
+models/*.h5
+models/*.pkl
+models/*.onnx
+
+# Generated sample data
+sample_data/*.wav
+sample_data/*.csv
+
+# TensorFlow / Keras
+*.keras
+saved_model/
+tf_model/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
